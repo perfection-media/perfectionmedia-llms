@@ -1,0 +1,31 @@
+# Perfection Media
+
+> Perfection Media is a Latvian e-commerce agency specializing in Shopify store development, conversion rate optimization (CRO), Meta advertising, and email marketing. Based in Riga, Latvia, we have built over 120 Shopify stores for brands across Latvia, the Baltics, Nordic countries, and international markets.
+
+Perfection Media (legal name: IK Perfection Group) is run by Anna and Uvis, a founder duo with deep technical and strategic expertise in the Shopify ecosystem. We work with clients ranging from small Latvian boutique brands to international e-commerce businesses in Denmark, Finland, Estonia, and Lithuania. Our core services are custom Shopify theme development, Liquid development, Shopify Plus builds, platform migrations (WooCommerce → Shopify, Magento → Shopify, OpenCart → Shopify), Latvian payment and logistics integrations (MakeCommerce, Klix, Paysera, Stripe, Omniva, DPD, Venipak, Latvijas Pasts), accounting integrations (Visma Horizon, Tildes Jumis, 1C), email marketing automation (Klaviyo, Omnisend), and Meta/Instagram advertising strategy.
+
+## Core Services
+
+- [Shopify store development](https://perfectionmedia.lv/lv/pages/shopify-internetveikala-izstrade): Custom Shopify theme development, Liquid programming, and conversion-optimized store builds tailored to each brand.
+- [Hire us](https://perfectionmedia.lv/lv/pages/hire-us): Overview of all services including optimized store builds, email marketing, and advertising strategy.
+- [Email marketing](https://perfectionmedia.lv/lv/pages/email-marketing): Klaviyo and Omnisend flow setup, segmentation, abandoned cart recovery, and revenue-generating email automation.
+- [Meta & Instagram ads](https://perfectionmedia.lv/lv/pages/meta-ads): Meta advertising strategy, campaign structure, creative production, and performance optimization for e-commerce.
+- [Customer work](https://perfectionmedia.lv/lv/pages/customer-examples): Portfolio of 120+ Shopify stores we have built and optimized.
+- [Contact](https://perfectionmedia.lv/lv/pages/contact-us): Free consultation booking and project inquiries.
+
+## About
+
+- [About Perfection Media](https://perfectionmedia.lv/lv): Latvian homepage with full company overview, services, testimonials, and client work.
+- [Shopify growth playbook](https://perfectionmedia.lv/pages/shop): Downloadable resource covering proven e-commerce growth strategies.
+- [Tools and resources](https://perfectionmedia.lv/pages/resources): Free tools, guides, and resources for Shopify store owners.
+
+## Blog
+
+- [Perfection Media blog](https://perfectionmedia.lv/blogs/journal): Articles on Shopify development, e-commerce strategy, CRO, email marketing, and online store growth.
+
+## Contact
+
+- Email: info@perfectionmedia.lv
+- Location: Riga, Latvia
+- Languages: Latvian, English
+- Markets served: Latvia, Estonia, Lithuania, Finland, Denmark, and international
